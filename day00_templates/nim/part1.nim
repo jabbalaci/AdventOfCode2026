@@ -11,7 +11,7 @@ import std/sequtils # toSeq(iter), map, filter
 #import std/tables
 #import std/sets
 
-import pykot
+# import pykot
 # import pykot/[console, converters, euler, fs, functional,
 #               pretty, process, jrandom, strings, jsystem, types, web]
 
