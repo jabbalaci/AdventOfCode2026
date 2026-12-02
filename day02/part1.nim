@@ -11,6 +11,10 @@ const pattern = "roygbv"
 proc calculate_distance(inst: string): int =
   var i = 0
   for c in inst:
+    if c == pattern[i]:  # small optimization; doesn't really change anything
+      result += pattern.len
+      continue
+    # else:
     inc i; if i > pattern.high: i = 0
     inc result
     while pattern[i] != c:
