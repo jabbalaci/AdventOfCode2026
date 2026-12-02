@@ -24,3 +24,4 @@ Targeted language: [Nim](https://nim-lang.org/). Fallback language: Python.
   - Awesome AoC / [Python](https://github.com/Bogdanp/awesome-advent-of-code#python)
 - Friends
   - [Mocsa's repo](https://github.com/Mocsa1974/AoC2026) [using JavaScript]
+  - [Gellei's repo](https://github.com/gelleicsaba/aoc/tree/main/2026) [using Nim]
