@@ -2,12 +2,20 @@
 #off:nimbang-args c -d:release
 #nimbang-settings hideDebugInfo
 
+discard """
+  Not an optimal solution:
+
+  $ time ./part1.nim
+  1.18 secs
+
+  This is a debug build, but still. It could be optimized,
+  it should be much faster.
+"""
+
 import std/strutils # strip, split, join
 import std/strformat # &"Hello {name}!"
 import std/sequtils # toSeq(iter), map, filter
-import std/sugar # =>, collect:
 import std/math # sum
-# import std/algorithm # sorted(seq), reversed(seq)
 import std/tables
 import std/sets
 
