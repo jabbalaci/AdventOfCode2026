@@ -177,6 +177,10 @@ proba/
 nimcache/
 temp/
 _template/
+config.nims
+nimble.develop
+nimble.paths
+nimbledeps
 
 part1
 part2
