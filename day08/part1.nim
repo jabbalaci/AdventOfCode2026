@@ -3,8 +3,6 @@
 #nimbang-settings hideDebugInfo
 
 import std/strutils # strip, split, join
-import std/strformat # &"Hello {name}!"
-import std/sequtils # toSeq(iter), map, filter
 
 proc read_input(fname: string): (string, int, int) =
   let
