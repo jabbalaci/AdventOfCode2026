@@ -153,10 +153,14 @@ proc prettyPrint(self: Grid) =
     for j in 0 .. self.lastIndex:
       let c = self.area[i][j]
       stdout.write case c
-        of 'F': "⌜"
-        of '7': "⌝"
-        of 'L': "⌞"
-        of 'J': "⌟"
+        of 'F': "┌"
+        of '7': "┐"
+        of 'L': "└"
+        of 'J': "┘"
+        of '.': "·"
+        of '#': "█"
+        of '-': "─"
+        of '|': "│"
         else: $c
     #
     echo ""
